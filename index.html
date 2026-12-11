@@ -1,0 +1,132 @@
+
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GAKUTO — Portfolio</title>
+<style>
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: #fafafa;
+  color: #171717;
+  font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif;
+}
+header {
+  padding: 28px 7%;
+  display: flex;
+  justify-content: space-between;
+  border-bottom: 1px solid #ddd;
+}
+.logo {
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: 3px;
+}
+nav a {
+  color: #171717;
+  text-decoration: none;
+  margin-left: 22px;
+  font-size: 12px;
+}
+main { padding: 110px 9% 80px; }
+small {
+  letter-spacing: 3px;
+  color: #777;
+}
+h1 {
+  font-size: clamp(55px, 12vw, 120px);
+  letter-spacing: -6px;
+  margin: 20px 0;
+  line-height: 1;
+}
+.intro {
+  font-size: 15px;
+  color: #666;
+  line-height: 2;
+  margin-top: 35px;
+}
+section {
+  padding: 65px 9%;
+  border-top: 1px solid #ddd;
+}
+h2 {
+  font-size: 13px;
+  letter-spacing: 3px;
+  margin-bottom: 35px;
+}
+.item {
+  padding: 22px 0;
+  border-bottom: 1px solid #ddd;
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+}
+footer {
+  padding: 35px 9%;
+  color: #888;
+  font-size: 11px;
+}
+@media(max-width:600px) {
+  header { padding: 22px 5%; }
+  nav a { margin-left: 10px; font-size: 10px; }
+  main { padding: 100px 7% 70px; }
+  h1 { letter-spacing: -3px; }
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo">GAKUTO.</div>
+  <nav>
+    <a href="#works">WORKS</a>
+    <a href="#journal">JOURNAL</a>
+    <a href="#about">ABOUT</a>
+  </nav>
+</header>
+
+<main>
+  <small>PERSONAL PORTFOLIO / 2026</small>
+  <h1>GAKUTO.</h1>
+  <div class="intro">
+    Photography, thoughts and everyday life.<br>
+    Welcome to my personal website.
+  </div>
+</main>
+
+<section id="works">
+  <h2>01 — WORKS</h2>
+  <div class="item">
+    <span>Photography</span>
+    <span>→</span>
+  </div>
+  <div class="item">
+    <span>Selected Works</span>
+    <span>→</span>
+  </div>
+</section>
+
+<section id="journal">
+  <h2>02 — JOURNAL</h2>
+  <div class="item">
+    <span>Coming soon</span>
+    <span>2026</span>
+  </div>
+</section>
+
+<section id="about">
+  <h2>03 — ABOUT</h2>
+  <p class="intro">
+    Hello, I'm Gakuto.<br>
+    This is my personal space on the internet.
+  </p>
+</section>
+
+<footer>
+  © 2026 GAKUTO. ALL RIGHTS RESERVED.
+</footer>
+
+</body>
+</html>
